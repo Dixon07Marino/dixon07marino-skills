@@ -6,8 +6,6 @@ disable-model-invocation: true
 
 # SDD ágil
 
-In Claude Code, read [the Claude Code adapter](../../docs/harness/claude-code.md) once per session before you follow this skill. It maps the Cursor names in pstack skills to Claude Code.
-
 Los temas viven en `sdd/<tema>/` en la raíz del repo, con la estructura de `sdd/README.md` (`README.md`, `spec.md` o `spec/`, `diseno.md`, `plan.md`, `referencia/`). `sdd/` es el tracker: tareas, bloqueos y estado viven ahí, no en issues externos. Si no existe `sdd/`, ver "Si falta `sdd/`". Gasta pocos tokens: lee solo lo que el paso necesita y nunca `referencia/`.
 
 ## Si falta `sdd/`

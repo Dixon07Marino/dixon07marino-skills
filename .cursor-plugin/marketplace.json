@@ -7,7 +7,7 @@
     {
       "name": "dx",
       "source": "pstack",
-      "description": "Personal skill set for writing less, higher-quality code. Based on pstack by Lauren Tan (MIT). Low-token, no subagents by default."
+      "description": "pstack by Lauren Tan (MIT), fresh from upstream, plus my own skills: sdd and notes-tracker."
     }
   ]
 }

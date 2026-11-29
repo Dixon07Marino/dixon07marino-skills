@@ -2,7 +2,7 @@
 
 Personal skill marketplace for Claude Code with one plugin, `dx`. Commands are `/dx:<skill>`.
 
-`dx` is based on [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (MIT), pruned and extended with my own skills (`/dx:sdd`) and a trimmed set from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT). See `NOTICES.md` for credits and local changes.
+`dx` is [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (MIT), taken fresh from upstream, plus two skills of my own: `/dx:sdd` and `/dx:notes-tracker`. See `NOTICES.md` for credits and local changes.
 
 ## Install
 
@@ -15,10 +15,10 @@ Then run `/reload-plugins` inside Claude Code.
 
 ## Layout
 
-- `pstack/`: source of truth for the plugin (skills, agents, docs).
+- `pstack/`: source of truth for the plugin (skills, agents, docs). My skills are `pstack/skills/sdd` and `pstack/skills/notes-tracker`.
 - `harness/pstack/claude-code/`: generated Claude Code tree that the marketplace installs. Do not edit by hand. After changing `pstack/`, run `node scripts/generate-pstack-harness-trees.mjs`.
-- `scripts/`: validation (`validate-plugins.mjs`, `check-pstack-docs.mjs`) and the tree generator.
-- `NOTICES.md`: third-party credits and the changes made to Matt Pocock's skills.
+- `scripts/`: upstream validation (`validate-plugins.mjs`, `check-pstack-docs.mjs`) and the tree generator.
+- `NOTICES.md`: third-party credits and local changes.
 
 ## Update
 
@@ -31,4 +31,4 @@ claude plugin update dx@dixon07marino-skills
 
 ## Syncing with upstream
 
-`git fetch upstream && git merge upstream/main`. Upstream is `cursor/plugins`. Re-delete any directories git reports as modify/delete conflicts. Matt's skills are vendored, so pull his changes by hand from his repo.
+Upstream is `cursor/plugins`. To pull Lauren's latest pstack, check out `pstack/`, `scripts/` and `schemas/` from `upstream/main`, put `pstack/skills/sdd` and `pstack/skills/notes-tracker` back, reapply the `dx` name in `pstack/plugin.json` and `pstack/.cursor-plugin/plugin.json`, then regenerate.
