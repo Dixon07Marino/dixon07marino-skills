@@ -291,6 +291,12 @@ these two skills are not part of upstream pstack. they're mine, added on top of 
 | [`/sdd`](./skills/sdd/SKILL.md) | you're working a topic in `sdd/` by phases: list topics, advance the next task, interview and plan a new topic, or close one. |
 | [`/notes-tracker`](./skills/notes-tracker/SKILL.md) | you want to log or update something in the Obsidian vault "Dixon's life": money, goals, projects, courses, weight, the week. |
 
+## Matt Pocock's skills
+
+from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT). `/matt-tdd` and `/matt-teach` are renamed so they don't clash with pstack's `/tdd` and `/teach`. start with `/ask-matt` to pick one.
+
+[`/ask-matt`](./skills/ask-matt/SKILL.md), [`/diagnosing-bugs`](./skills/diagnosing-bugs/SKILL.md), [`/grill-with-docs`](./skills/grill-with-docs/SKILL.md), [`/triage`](./skills/triage/SKILL.md), [`/improve-codebase-architecture`](./skills/improve-codebase-architecture/SKILL.md), [`/setup-matt-pocock-skills`](./skills/setup-matt-pocock-skills/SKILL.md), [`/matt-tdd`](./skills/matt-tdd/SKILL.md), [`/to-spec`](./skills/to-spec/SKILL.md), [`/to-tickets`](./skills/to-tickets/SKILL.md), [`/wayfinder`](./skills/wayfinder/SKILL.md), [`/implement`](./skills/implement/SKILL.md), [`/implement-spec`](./skills/implement-spec/SKILL.md), [`/prototype`](./skills/prototype/SKILL.md), [`/research`](./skills/research/SKILL.md), [`/domain-modeling`](./skills/domain-modeling/SKILL.md), [`/codebase-design`](./skills/codebase-design/SKILL.md), [`/code-review`](./skills/code-review/SKILL.md), [`/pr`](./skills/pr/SKILL.md), [`/retro`](./skills/retro/SKILL.md), [`/wizard`](./skills/wizard/SKILL.md), [`/grill-me`](./skills/grill-me/SKILL.md), [`/grilling`](./skills/grilling/SKILL.md), [`/handoff`](./skills/handoff/SKILL.md), [`/matt-teach`](./skills/matt-teach/SKILL.md), [`/to-questionnaire`](./skills/to-questionnaire/SKILL.md), [`/wait-what`](./skills/wait-what/SKILL.md), [`/writing-for-agents`](./skills/writing-for-agents/SKILL.md).
+
 ## automations
 
 pstack also ships a dormant [benny automation pack](https://github.com/cursor/plugins/tree/main/pstack/automations/benny). benny triages slack issue reports, then reproduces and fixes confirmed bugs with real ui evidence. its files are not registered as slash skills.
